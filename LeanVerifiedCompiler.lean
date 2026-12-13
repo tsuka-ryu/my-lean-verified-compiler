@@ -1,3 +1,4 @@
 import LeanVerifiedCompiler.Common
 import LeanVerifiedCompiler.Source
 import LeanVerifiedCompiler.Wasm
+import LeanVerifiedCompiler.Compile
